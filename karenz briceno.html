@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Delicias Cinnamon | Roles de Canela y Más</title>
+
+    <script>
+    !function(f,b,e,v,n,t,s)
+    {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+    if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+    n.queue=[];t=b.createElement(e);t.async=!0;
+    t.src=v;s=b.getElementsByTagName(e)[0];
+    s.parentNode.insertBefore(t,s)}(window, document,'script',
+    'https://connect.facebook.net/en_US/fbevents.js');
+    // Reemplaza TU_ID_DE_PIXEL_AQUI con el número que te dé Facebook Business Suite
+    fbq('init', '123456789012345'); 
+    fbq('track', 'PageView');
+    </script>
+    <noscript>
+    <img height="1" width="1" style="display:none" 
+         src="https://www.facebook.com/tr?id=TU_ID_DE_PIXEL_AQUI&ev=PageView&noscript=1"/>
+    </noscript>
+    <style>
+        /* Variables de color de la marca */
+        :root {
+            --color-principal: #6f4e37; /* Marrón canela café */
+            --color-secundario: #b8860b; /* Dorado glaseado */
+            --color-fondo: #faf5ef; /* Crema suave */
+            --color-texto: #332211;
+            --blanco: #ffffff;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: var(--color-fondo);
+            color: var(--color-texto);
+            line-height: 1.6;
+        }
+
+        /* Encabezado / Navegación */
+        header {
+            background-color: var(--blanco);
+            padding: 1.5rem 2rem;
+            position: sticky;
+            top: 0;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            z-index: 1000;
+        }
+
+        header h1 {
+            color: var(--color-principal);
+            font-size: 1.8rem;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: var(--color-texto);
+            margin-left: 1.5rem;
+            font-weight: 600;
+            transition: color 0.3s;
+        }
+
+        nav a:hover {
+            color: var(--color-secundario);
+        }
+
+        /* Sección Hero (Bienvenida) */
+        .hero {
+            background: linear-gradient(rgba(111, 78, 55, 0.7), rgba(111, 78, 55, 0.5)), url('https://images.unsplash.com/photo-1509440159596-0249088772ff?q=80&w=1200') no-repeat center center/cover;
+            height: 60vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            color: var(--blanco);
+            padding: 0 1rem;
+        }
+
+        .hero h2 {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            max-width: 600px;
+            text-shadow: 1px 1px 3px rgba(0,0,0,0.5);
+        }
+
+        /* Sección Menú */
+        .contenedor {
+            max-width: 1100px;
+            margin: 3rem auto;
+            padding: 0 1.5rem;
+        }
+
+        .titulo-seccion {
+            text-align: center;
+            color: var(--color-principal);
+            margin-bottom: 2rem;
+            font-size: 2.2rem;
+            position: relative;
+        }
+
+        .titulo-seccion::after {
+            content: '';
+            display: block;
+            width: 80px;
+            height: 3px;
+            background-color: var(--color-secundario);
+            margin: 0.5rem auto 0;
+        }
+
+        .categoria-titulo {
+            color: var(--color-principal);
+            margin: 2rem 0 1rem 0;
+            border-left: 5px solid var(--color-secundario);
+            padding-left: 0.5rem;
+        }
+
+        .grid-productos {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem;
+        }
+
+        /* Tarjetas de Productos */
+        .tarjeta {
+            background-color: var(--blanco);
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+            transition: transform 0.3s;
+        }
+
+        .tarjeta:hover {
+            transform: translateY(-5px);
+        }
+
+        .tarjeta img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+        }
+
+        .tarjeta-info {
+            padding: 1.5rem;
+        }
+
+        .tarjeta-info h4 {
+            font-size: 1.3rem;
+            margin-bottom: 0.5rem;
+            color: var(--color-texto);
+        }
+
+        .tarjeta-info p {
+            color: #666;
+            font-size: 0.95rem;
+            margin-bottom: 1rem;
+        }
+
+        .precio {
+            font-weight: bold;
+            color: var(--color-principal);
+            font-size: 1.2rem;
+        }
+
+        /* Contacto / Pedidos */
+        .contacto {
+            background-color: var(--blanco);
+            padding: 3rem 1.5rem;
+            text-align: center;
+            margin-top: 4rem;
+        }
+
+        .btn-whatsapp {
+            display: inline-block;
+            background-color: #25d366;
+            color: white;
+            padding: 0.8rem 2rem;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: bold;
+            margin-top: 1.5rem;
+            box-shadow: 0 4px 10px rgba(37, 211, 102, 0.3);
+            transition: background-color 0.3s;
+        }
+
+        .btn-whatsapp:hover {
+            background-color: #1ebd57;
+        }
+
+        /* Pie de página */
+        footer {
+            background-color: var(--color-principal);
+            color: var(--blanco);
+            text-align: center;
+            padding: 1.5rem;
+            font-size: 0.9rem;
+        }
+
+        /* Adaptabilidad para teléfonos */
+        @media (max-width: 768px) {
+            header {
+                flex-direction: column;
+                gap: 1rem;
+            }
+            nav a {
+                margin: 0 0.7rem;
+            }
+            .hero h2 {
+                font-size: 2.2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Delicias Cinnamon ☕✨</h1>
+        <nav>
+            <a href="#inicio">Inicio</a>
+            <a href="#menu">Nuestro Menú</a>
+            <a href="#contacto">Haz tu Pedido</a>
+        </nav>
+    </header>
+
+    <section class="hero" id="inicio">
+        <h2>El auténtico sabor del cinnamon roll</h2>
+        <p>Hechos a mano, horneados a la perfección y con los toppings más deliciosos. ¡Acompáñalos con un buen café o un batido refrescante!</p>
+    </section>
+
+    <main class="contenedor" id="menu">
+        <h3 class="titulo-seccion">Nuestro Menú</h3>
+
+        <h3 class="categoria-titulo">Roles de Canela</h3>
+        <div class="grid-productos">
+            <div class="tarjeta">
+                <img src="https://images.unsplash.com/photo-1541658016709-82535e94bc69?q=80&w=500" alt="Cinnamon Roll Clásico">
+                <div class="tarjeta-info">
+                    <h4>Rol Clásico</h4>
+                    <p>El tradicional rol de canela bañado en nuestro glaseado original de queso crema suave.</p>
+                    <span class="precio">$2.50</span>
+                </div>
+            </div>
+
+            <div class="tarjeta">
+                <img src="https://images.unsplash.com/photo-1612240498936-65f5101365d2?q=80&w=500" alt="Rol de Chocolate">
+                <div class="tarjeta-info">
+                    <h4>Rol de Chocolate & Nutella</h4>
+                    <p>Para los amantes del chocolate: relleno de cacao y cubierto con hilos de Nutella y lluvia de avellanas.</p>
+                    <span class="precio">$3.00</span>
+                </div>
+            </div>
+
+            <div class="tarjeta">
+                <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?q=80&w=500" alt="Rol de Dulce de Leche">
+                <div class="tarjeta-info">
+                    <h4>Rol de Arequipe / Manjar</h4>
+                    <p>Una combinación perfecta de canela y un generoso topping de dulce de leche con trozos de nueces.</p>
+                    <span class="precio">$3.00</span>
+                </div>
+            </div>
+        </div>
+
+        <h3 class="categoria-titulo">Cafés para Acompañar</h3>
+        <div class="grid-productos">
+            <div class="tarjeta">
+                <img src="https://images.unsplash.com/photo-1541167760496-1628856ab772?q=80&w=500" alt="Café Latte">
+                <div class="tarjeta-info">
+                    <h4>Café Latte</h4>
+                    <p>Espresso perfecto combinado con leche vaporizada sedosa.</p>
+                    <span class="precio">$1.50</span>
+                </div>
+            </div>
+
+            <div class="tarjeta">
+                <img src="https://images.unsplash.com/photo-1572442388796-11668a67e53d?q=80&w=500" alt="Mocaccino">
+                <div class="tarjeta-info">
+                    <h4>Mocaccino</h4>
+                    <p>El balance perfecto entre espresso, leche y un toque de jarabe de chocolate oscuro.</p>
+                    <span class="precio">$2.00</span>
+                </div>
+            </div>
+        </div>
+
+        <h3 class="categoria-titulo">Batidos de Frutas (100% Natural)</h3>
+        <div class="grid-productos">
+            <div class="tarjeta">
+                <img src="https://images.unsplash.com/photo-1553530666-ba11a7da3888?q=80&w=500" alt="Batido de Fresa">
+                <div class="tarjeta-info">
+                    <h4>Batido de Fresa Intenso</h4>
+                    <p>Fresas frescas seleccionadas, preparadas con agua o leche según tu preferencia.</p>
+                    <span class="precio">$2.20</span>
+                </div>
+            </div>
+
+            <div class="tarjeta">
+                <img src="https://images.unsplash.com/photo-1526424382096-74a93e105682?q=80&w=500" alt="Batido Tropical">
+                <div class="tarjeta-info">
+                    <h4>Batido Tropical Mix</h4>
+                    <p>Una refrescante combinación de mango, piña y un toque de pasión para los días calurosos.</p>
+                    <span class="precio">$2.50</span>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <section class="contacto" id="contacto">
+        <h3 class="titulo-seccion">¿Te provoca uno?</h3>
+        <p>Hacemos entregas a domicilio y pedidos personalizados para eventos.</p>
+        <a href="https://wa.me/584120000000?text=Hola!%20Quiero%20hacer%20un%20pedido%20en%20Delicias%20Cinnamon" class="btn-whatsapp" target="_blank">
+            Pedir por WhatsApp 📱
+        </a>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Delicias Cinnamon. Todos los derechos reservados.</p>
+    </footer>
+
+</body>
+</html>
